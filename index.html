@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gonçalves Office | Planta Interativa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">GO<span>.</span></div>
+    <nav><a href="#planta">Planta</a><a href="#ambientes">Ambientes</a><a href="#sobre">Sobre</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="etiqueta">ESPAÇO CORPORATIVO</p>
+      <h1>Conheça nosso <span>escritório</span></h1>
+      <p>Explore os ambientes da Gonçalves Office. Clique em um cômodo da planta para conhecer sua função e seus itens.</p>
+      <a class="botao" href="#planta">Explorar planta</a>
+    </section>
+
+    <section class="secao" id="planta">
+      <div class="titulo-secao">
+        <p class="etiqueta">MAPA INTERATIVO</p>
+        <h2>Planta baixa</h2>
+        <p>Selecione uma das áreas destacadas na planta.</p>
+      </div>
+      <div class="planta-wrap">
+        <img src="planta.png" alt="Planta baixa do escritório com cinco ambientes">
+        <!-- Coordenadas em relação à imagem de 900 x 600 -->
+        <a class="comodo recepcao" href="#recepcao" aria-label="Ver recepção"></a>
+        <a class="comodo escritorio" href="#escritorio" aria-label="Ver escritório"></a>
+        <a class="comodo reunioes" href="#reunioes" aria-label="Ver sala de reuniões"></a>
+        <a class="comodo copa" href="#copa" aria-label="Ver copa"></a>
+        <a class="comodo banheiro" href="#banheiro" aria-label="Ver banheiro"></a>
+      </div>
+      <p class="dica">Dica: passe o mouse sobre um cômodo para destacá-lo e clique para ver os detalhes.</p>
+    </section>
+
+    <section class="secao ambientes" id="ambientes">
+      <div class="titulo-secao">
+        <p class="etiqueta">CADA ESPAÇO TEM SUA FUNÇÃO</p>
+        <h2>Informações dos ambientes</h2>
+      </div>
+
+      <article class="info" id="recepcao">
+        <span class="numero">01</span><div><h3>Recepção</h3>
+        <p>É o primeiro espaço de contato com visitantes e clientes, preparado para oferecer atendimento e acolhimento.</p>
+        <p class="lista"><b>Itens:</b> balcão de atendimento, sofá, cadeira e porta de entrada.</p></div>
+      </article>
+      <article class="info" id="escritorio">
+        <span class="numero">02</span><div><h3>Escritório</h3>
+        <p>Área principal de trabalho da equipe, organizada para atividades administrativas e uso de computadores.</p>
+        <p class="lista"><b>Itens:</b> quatro mesas de trabalho, cadeiras, computadores, impressora e armário.</p></div>
+      </article>
+      <article class="info" id="reunioes">
+        <span class="numero">03</span><div><h3>Sala de reuniões</h3>
+        <p>Ambiente destinado a conversas em equipe, apresentações, planejamento e reuniões com clientes.</p>
+        <p class="lista"><b>Itens:</b> mesa de reunião, seis cadeiras, TV e porta.</p></div>
+      </article>
+      <article class="info" id="copa">
+        <span class="numero">04</span><div><h3>Copa</h3>
+        <p>Espaço de apoio para refeições rápidas e para guardar e preparar alimentos.</p>
+        <p class="lista"><b>Itens:</b> geladeira, micro-ondas, pia, mesa e porta.</p></div>
+      </article>
+      <article class="info" id="banheiro">
+        <span class="numero">05</span><div><h3>Banheiro</h3>
+        <p>Ambiente reservado para higiene e necessidades pessoais dos funcionários e visitantes.</p>
+        <p class="lista"><b>Itens:</b> vaso sanitário, pia e porta.</p></div>
+      </article>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <p class="etiqueta">GONÇALVES OFFICE</p>
+      <h2>Um espaço pensado para trabalhar melhor.</h2>
+      <p>Organização, praticidade e conforto em cada ambiente.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Gonçalves Office • Projeto escolar de planta baixa interativa</footer>
+</body>
+</html>
